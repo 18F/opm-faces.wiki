@@ -5,3 +5,4 @@
 - [ ] Analytics on FACES Brief
 - [ ] Interview retirees
 - [ ] Current release of the three DLLs powering FACES
+- [ ] Access in OPM env to git via: (1) Windows shell / CL; (2) GUI client like GitHub Desktop
